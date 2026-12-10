@@ -21,7 +21,6 @@ O notebook [`Atividade1_MLP_RBF.ipynb`](Atividade1_MLP_RBF.ipynb) já está salv
    - parâmetros configuráveis: neurônios da camada oculta, função de ativação, taxa de aprendizado e épocas.
 4. **Perceptron simples** no AND e no XOR, para mostrar o limite de um modelo linear.
 5. **Experimentos no XOR** com 5 configurações (ativação e taxa de aprendizado), incluindo curvas de erro, predições, fronteiras de decisão e um teste de robustez com 20 sementes.
-6. **Discussão** dos resultados.
 
 ## Resultados principais
 
