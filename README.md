@@ -2,6 +2,8 @@
 
 Atividade 1 da disciplina de **Redes Neurais** – Universidade Estadual do Ceará (UECE).
 
+**Autor:** Francisco Cláudio da Silva Sena Filho
+
 Implementação manual, só com **NumPy, Pandas e Matplotlib**, de uma Rede Neural **Multilayer Perceptron (MLP)**, das funções de ativação e do algoritmo de **Backpropagation**, sem PyTorch, TensorFlow, Keras ou redes prontas do Scikit-learn.
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/f-claudiosena/MLP-e-Backpropagation/blob/main/Atividade1_MLP_RBF.ipynb)
