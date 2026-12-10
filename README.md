@@ -8,7 +8,7 @@ Implementação manual, só com **NumPy, Pandas e Matplotlib**, de uma Rede Neur
 
 ## Conteúdo
 
-O notebook [`Atividade1_MLP_RBF.ipynb`](Atividade1_MLP_RBF.ipynb) contém:
+O notebook [`Atividade1_MLP_RBF.ipynb`](Atividade1_MLP_RBF.ipynb) já está salvo com todas as saídas e gráficos. Ele contém:
 
 1. **Funções de ativação**: Sigmoid, Tanh e ReLU com suas derivadas, verificadas contra a derivada numérica.
 2. **Função de base radial Gaussiana (RBF)**: testada com diferentes entradas, centros e larguras, com gráficos em 1D e 2D.
